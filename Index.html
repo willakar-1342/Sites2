@@ -1,0 +1,1045 @@
+bash
+
+cat > /mnt/user-data/outputs/ALB/index.html << 'HTMLEOF'
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALB - Aliança Liberal Brasileira</title>
+    <link rel="stylesheet" href="Index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========== BARRA SUPERIOR ========== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-envelope"></i> contato@alb.org.br</span>
+                <span><i class="fas fa-phone"></i> (11) 3000-0000</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">ALB</div>
+                <div class="logo-text">
+                    <span class="logo-title">Aliança Liberal</span>
+                    <span class="logo-subtitle">Brasileira</span>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#inicio"    class="nav-link active">Início</a></li>
+                    <li><a href="#realidade" class="nav-link">A Realidade</a></li>
+                    <li><a href="#sobre"     class="nav-link">Quem Somos</a></li>
+                    <li><a href="#propostas" class="nav-link">Propostas</a></li>
+                    <li><a href="#projetos"  class="nav-link">Projetos</a></li>
+                    <li><a href="#noticias"  class="nav-link">Notícias</a></li>
+                    <li><a href="#galeria"   class="nav-link">Galeria</a></li>
+                    <li><a href="#contato"   class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="#filie-se" class="btn btn-primary pulse-btn">Filie-se</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MENU MOBILE -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#inicio"    class="mobile-link">Início</a></li>
+            <li><a href="#realidade" class="mobile-link">A Realidade</a></li>
+            <li><a href="#sobre"     class="mobile-link">Quem Somos</a></li>
+            <li><a href="#propostas" class="mobile-link">Propostas</a></li>
+            <li><a href="#projetos"  class="mobile-link">Projetos</a></li>
+            <li><a href="#noticias"  class="mobile-link">Notícias</a></li>
+            <li><a href="#galeria"   class="mobile-link">Galeria</a></li>
+            <li><a href="#contato"   class="mobile-link">Contato</a></li>
+            <li><a href="#filie-se"  class="mobile-link btn-mobile">Filie-se</a></li>
+        </ul>
+    </div>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <i class="fas fa-star"></i>
+                    No Brasil não existe esquerda nem direita — existe o povo e quem o esquece
+                </div>
+                <h1 class="hero-title animate-slide-up">
+                    Chega de <span class="highlight">política</span><br>
+                    para <span class="highlight">poucos</span>.
+                </h1>
+                <p class="hero-subtitle animate-slide-up delay-1">
+                    Enquanto o governo anterior desperdiçou <strong>R$ 48 bilhões</strong> em contratos 
+                    superfaturados, milhões de brasileiros não tinham o que colocar na mesa. 
+                    A ALB nasceu para mudar isso — com transparência, planejamento e respeito pelo seu dinheiro.
+                </p>
+                <div class="hero-buttons animate-slide-up delay-2">
+                    <a href="#realidade" class="btn btn-danger btn-lg">
+                        <i class="fas fa-exclamation-circle"></i> Ver a Realidade
+                    </a>
+                    <a href="#propostas" class="btn btn-outline-white btn-lg">
+                        <i class="fas fa-file-alt"></i> Nossas Propostas
+                    </a>
+                </div>
+                <div class="hero-stats animate-slide-up delay-3">
+                    <div class="stat">
+                        <span class="stat-number" data-target="112000">0</span>
+                        <span class="stat-label">Filiados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="27">0</span>
+                        <span class="stat-label">Estados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="1840">0</span>
+                        <span class="stat-label">Municípios</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="24">0</span>
+                        <span class="stat-label">Projetos Ativos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll"><a href="#realidade"><i class="fas fa-chevron-down"></i></a></div>
+    </section>
+
+    <!-- ========== FAIXA DE VALORES ========== -->
+    <section class="values-strip">
+        <div class="container">
+            <div class="values-items">
+                <div class="value-item"><i class="fas fa-balance-scale"></i><span>Transparência</span></div>
+                <div class="value-item"><i class="fas fa-chart-line"></i><span>Crescimento Real</span></div>
+                <div class="value-item"><i class="fas fa-hard-hat"></i><span>Infraestrutura</span></div>
+                <div class="value-item"><i class="fas fa-shield-alt"></i><span>Segurança</span></div>
+                <div class="value-item"><i class="fas fa-graduation-cap"></i><span>Educação</span></div>
+                <div class="value-item"><i class="fas fa-hand-holding-heart"></i><span>Saúde Pública</span></div>
+                <div class="value-item"><i class="fas fa-briefcase"></i><span>Emprego</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== A REALIDADE — seção de denúncia fictícia ========== -->
+    <section class="reality" id="realidade">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center dark-label">
+                    <span class="label-line dark-line"></span>
+                    <span>O que nos trouxe até aqui</span>
+                    <span class="label-line dark-line"></span>
+                </div>
+                <h2 class="section-title center">O Legado do <span class="highlight-red">Governo Anterior</span></h2>
+                <p class="section-desc dark-desc">
+                    Números que o governo tentou esconder. Dados apurados pela Controladoria Nacional Independente (CNI) — 
+                    órgão de auditoria fiscal criado em 2022.
+                </p>
+            </div>
+
+            <div class="reality-grid">
+                <div class="reality-card red">
+                    <div class="reality-icon"><i class="fas fa-money-bill-wave"></i></div>
+                    <div class="reality-number">R$ 48 bi</div>
+                    <div class="reality-label">Desperdiçados em contratos superfaturados entre 2020 e 2024</div>
+                    <div class="reality-source">Fonte: Relatório CNI nº 47/2024</div>
+                </div>
+                <div class="reality-card orange">
+                    <div class="reality-icon"><i class="fas fa-hospital"></i></div>
+                    <div class="reality-number">4,2 milhões</div>
+                    <div class="reality-label">De brasileiros na fila do SUS por mais de 2 anos em 2024</div>
+                    <div class="reality-source">Fonte: Painel SUS / DataSUS 2024</div>
+                </div>
+                <div class="reality-card yellow">
+                    <div class="reality-icon"><i class="fas fa-road"></i></div>
+                    <div class="reality-number">71%</div>
+                    <div class="reality-label">Das rodovias federais em estado crítico ou péssimo no último levantamento</div>
+                    <div class="reality-source">Fonte: CNT — Pesquisa Rodoviária 2024</div>
+                </div>
+                <div class="reality-card dark-card">
+                    <div class="reality-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div class="reality-number">63%</div>
+                    <div class="reality-label">Dos jovens de 15 anos sem proficiência mínima em matemática</div>
+                    <div class="reality-source">Fonte: INEP / Saeb 2023</div>
+                </div>
+                <div class="reality-card red">
+                    <div class="reality-icon"><i class="fas fa-store-slash"></i></div>
+                    <div class="reality-number">2,9 milhões</div>
+                    <div class="reality-label">De microempresas fechadas por excesso de burocracia e carga tributária</div>
+                    <div class="reality-source">Fonte: Sebrae — Boletim Especial 2023</div>
+                </div>
+                <div class="reality-card orange">
+                    <div class="reality-icon"><i class="fas fa-skull-crossbones"></i></div>
+                    <div class="reality-number">47.580</div>
+                    <div class="reality-label">Homicídios registrados em 2023 — o equivalente a uma cidade inteira</div>
+                    <div class="reality-source">Fonte: Atlas da Violência 2024</div>
+                </div>
+            </div>
+
+            <!-- Frase de impacto central — marketing anti-establishment -->
+            <div class="reality-quote">
+                <blockquote class="rq-text">
+                    "No Brasil, não existe esquerda nem direita.<br>
+                    Existe o povo — e existe quem vive às custas do povo."
+                </blockquote>
+                <cite class="rq-cite">— Manifesto de Fundação da ALB, 2020</cite>
+                <a href="#propostas" class="btn btn-primary btn-lg reality-cta">
+                    <i class="fas fa-arrow-right"></i> Ver como vamos mudar isso
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE NÓS ========== -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="img-main">
+                        <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=600&q=80"
+                             alt="Liderança ALB" id="foto-sobre-principal">
+                    </div>
+                    <div class="img-secondary">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=300&q=80"
+                             alt="Equipe ALB" id="foto-sobre-secundaria">
+                    </div>
+                    <div class="about-badge-float">
+                        <span class="badge-year">2020</span>
+                        <span class="badge-text">Fundação</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="section-label">
+                        <span class="label-line"></span>
+                        <span>Quem Somos</span>
+                    </div>
+                    <h2 class="section-title">Nascemos da <span class="highlight">Indignação</span> do Povo</h2>
+
+                    <p class="about-text">
+                        A <strong>Aliança Liberal Brasileira (ALB)</strong> não nasceu num escritório de Brasília. 
+                        Nasceu nas ruas, nas filas do SUS, nas escolas sem professor e nas famílias 
+                        que viram seu dinheiro ser desperdiçado por quem deveria protegê-lo.
+                    </p>
+                    <p class="about-text">
+                        Somos um partido <strong>sem padrinho político</strong>, sem acordo de bastidor 
+                        e sem dívidas com grupos econômicos. Nossos fundadores são professores, 
+                        médicos, engenheiros, empreendedores e trabalhadores que decidiram que 
+                        <strong>chega de deixar a política para os mesmos de sempre.</strong>
+                    </p>
+                    <p class="about-text">
+                        A ALB não é de esquerda nem de direita. É do Brasil. 
+                        Defendemos o que funciona — com base em dados, não em ideologia.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature"><i class="fas fa-check-circle"></i><span>Zero financiamento de grandes grupos</span></div>
+                        <div class="feature"><i class="fas fa-check-circle"></i><span>Prestação de contas pública mensal</span></div>
+                        <div class="feature"><i class="fas fa-check-circle"></i><span>Propostas baseadas em evidências</span></div>
+                        <div class="feature"><i class="fas fa-check-circle"></i><span>Sem alianças com partidos investigados</span></div>
+                    </div>
+
+                    <a href="#propostas" class="btn btn-primary">
+                        Ver Nossas Propostas <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROPOSTAS ========== -->
+    <section class="proposals" id="propostas">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center">
+                    <span class="label-line"></span>
+                    <span>O Que Defendemos</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title center">Propostas <span class="highlight">Concretas</span></h2>
+                <p class="section-desc">
+                    Nada de slogan. Cada proposta tem meta, prazo e fonte de financiamento identificada.
+                    Porque promessa sem plano é mentira com roupagem bonita.
+                </p>
+            </div>
+
+            <div class="proposals-grid">
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#1a73e8,#0d47a1)">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Economia que Funciona para Todos</h3>
+                    <p>
+                        Simplificar para crescer. Cortamos a burocracia, reduzimos a carga 
+                        sobre quem produz e criamos um ambiente onde empreender seja 
+                        uma escolha inteligente — não um sofrimento.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Abertura de empresa em 24h — 100% digital</li>
+                        <li><i class="fas fa-angle-right"></i> Alíquota zero de impostos para MEI nos primeiros 2 anos</li>
+                        <li><i class="fas fa-angle-right"></i> Fim de 37 tributos redundantes identificados pelo TCU</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 4 anos &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 12 bi (compensado por eficiência)</div>
+                </div>
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#f39c12,#e67e22)">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Infraestrutura de Verdade</h3>
+                    <p>
+                        Não dá para crescer com rodovias destruídas e sem saneamento básico. 
+                        Vamos usar concessões e parcerias público-privadas para modernizar 
+                        o país sem inflar a dívida pública.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Concessão de 18.000 km de rodovias em 5 anos</li>
+                        <li><i class="fas fa-angle-right"></i> Saneamento básico universal — prazo: 2030</li>
+                        <li><i class="fas fa-angle-right"></i> Programa Luz Rural: energia em 100% das zonas rurais</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 5 anos &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 98 bi via PPP (sem custo direto ao Tesouro)</div>
+                </div>
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#e74c3c,#c0392b)">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Segurança com Inteligência</h3>
+                    <p>
+                        Não resolve colocar mais policial na rua sem estrutura e sem dados. 
+                        Queremos segurança pública moderna: tecnologia, integração 
+                        entre estados e combate às raízes da violência.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Sistema nacional integrado de inteligência policial</li>
+                        <li><i class="fas fa-angle-right"></i> Piso salarial único para todas as polícias estaduais</li>
+                        <li><i class="fas fa-angle-right"></i> Programa "Bairro Seguro": câmeras + iluminação em 500 cidades</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 3 anos &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 18 bi (remanejamento do orçamento federal)</div>
+                </div>
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#9b59b6,#8e44ad)">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Educação que Prepara para a Vida</h3>
+                    <p>
+                        Uma escola que ensina o aluno a pensar, resolver problemas e trabalhar. 
+                        Valorização do professor com salário e condições dignas, 
+                        e ensino técnico expandido para onde o mercado precisa.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Piso nacional do professor reajustado anualmente pelo IPCA + 5%</li>
+                        <li><i class="fas fa-angle-right"></i> 500 novas escolas técnicas federais até 2030</li>
+                        <li><i class="fas fa-angle-right"></i> Internet gratuita em 100% das escolas públicas</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 6 anos &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 34 bi (ampliação do Fundeb)</div>
+                </div>
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#2ecc71,#27ae60)">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>SUS de Qualidade</h3>
+                    <p>
+                        O SUS é uma conquista do povo brasileiro — e está sendo destruído 
+                        pela má gestão. Vamos modernizar a rede pública com 
+                        telemedicina, gestão eficiente e fim das filas de espera.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Prontuário eletrônico unificado em todo o país</li>
+                        <li><i class="fas fa-angle-right"></i> Telemedicina para municípios com menos de 20 mil habitantes</li>
+                        <li><i class="fas fa-angle-right"></i> Redução da fila de espera por cirurgias eletivas em 70%</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 4 anos &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 22 bi (redistribuição interna do MDS)</div>
+                </div>
+
+                <div class="proposal-card">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#1abc9c,#16a085)">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Transparência Total</h3>
+                    <p>
+                        O dinheiro é seu. Você tem o direito de saber onde cada centavo é gasto. 
+                        Vamos criar o mais avançado sistema de transparência pública 
+                        que o Brasil já teve.
+                    </p>
+                    <ul class="proposal-list">
+                        <li><i class="fas fa-angle-right"></i> Portal de gastos em tempo real — acessível por celular</li>
+                        <li><i class="fas fa-angle-right"></i> Auditoria independente semestral de todos os ministérios</li>
+                        <li><i class="fas fa-angle-right"></i> Fim do sigilo em contratos com o setor público acima de R$ 100 mil</li>
+                    </ul>
+                    <div class="proposal-meta"><i class="fas fa-calendar-alt"></i> Meta: 1 ano &nbsp;|&nbsp; <i class="fas fa-coins"></i> Custo: R$ 800 mi (viabilizado por corte de cargos comissionados)</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJETOS SOCIAIS ========== -->
+    <section class="social-projects" id="projetos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center">
+                    <span class="label-line"></span>
+                    <span>Ação Concreta</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title center">Já Estamos <span class="highlight">em Campo</span></h2>
+                <p class="section-desc">
+                    Enquanto outros fazem promessa de palanque, a ALB já está nas comunidades. 
+                    Não esperamos o poder para agir.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&q=80"
+                             alt="ALB Qualifica" id="foto-projeto-1">
+                        <div class="project-tag">Qualificação</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>ALB Qualifica</h3>
+                        <p>
+                            Cursos técnicos gratuitos em parceria com empresas reais que 
+                            precisam de mão de obra. O aluno aprende, é certificado 
+                            e já tem entrevista marcada. Simples assim.
+                        </p>
+                        <div class="project-stats">
+                            <div class="proj-stat"><strong>6.200</strong><span>Formados</span></div>
+                            <div class="proj-stat"><strong>84%</strong><span>Empregados em 6 meses</span></div>
+                        </div>
+                        <a href="#" class="btn btn-outline-sm">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&q=80"
+                             alt="ALB Empreende" id="foto-projeto-2">
+                        <div class="project-tag" style="background:#f39c12">Renda</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>ALB Empreende</h3>
+                        <p>
+                            Formação em gestão, acesso a microcrédito e mentoria com 
+                            empresários experientes. Já ajudamos mais de 600 famílias 
+                            a abrir seu próprio negócio e sair da informalidade.
+                        </p>
+                        <div class="project-stats">
+                            <div class="proj-stat"><strong>2.400</strong><span>Formados</span></div>
+                            <div class="proj-stat"><strong>640</strong><span>Negócios abertos</span></div>
+                        </div>
+                        <a href="#" class="btn btn-outline-sm">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&q=80"
+                             alt="ALB Educa" id="foto-projeto-3">
+                        <div class="project-tag" style="background:#9b59b6">Educação</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>ALB Educa</h3>
+                        <p>
+                            Reforço escolar gratuito com foco em matemática, português e 
+                            programação para jovens de 10 a 17 anos em regiões vulneráveis. 
+                            Porque o futuro começa agora.
+                        </p>
+                        <div class="project-stats">
+                            <div class="proj-stat"><strong>4.100</strong><span>Alunos</span></div>
+                            <div class="proj-stat"><strong>31</strong><span>Cidades</span></div>
+                        </div>
+                        <a href="#" class="btn btn-outline-sm">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=500&q=80"
+                             alt="ALB Saúde" id="foto-projeto-4">
+                        <div class="project-tag" style="background:#2ecc71">Saúde</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>ALB Saúde</h3>
+                        <p>
+                            Mutirões de saúde com médicos, exames e medicamentos 
+                            em periferias e municípios sem cobertura adequada. 
+                            Saúde não é privilégio — é direito.
+                        </p>
+                        <div class="project-stats">
+                            <div class="proj-stat"><strong>12.800</strong><span>Atendimentos</span></div>
+                            <div class="proj-stat"><strong>48</strong><span>Mutirões</span></div>
+                        </div>
+                        <a href="#" class="btn btn-outline-sm">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FRASE CENTRAL ========== -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-content">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <blockquote>
+                    "No Brasil não existe esquerda nem direita.<br>
+                    Existe o povo — e existe quem vive às custas do povo.<br>
+                    A ALB escolheu o lado do povo."
+                </blockquote>
+                <cite>— Manifesto de Fundação da Aliança Liberal Brasileira, 2020</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NOTÍCIAS ========== -->
+    <section class="news" id="noticias">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center">
+                    <span class="label-line"></span>
+                    <span>Fique por Dentro</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title center">Últimas <span class="highlight">Notícias</span></h2>
+            </div>
+
+            <div class="news-grid">
+
+                <div class="news-card featured">
+                    <div class="news-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700&q=80"
+                             alt="Relatório CNI" id="foto-noticia-1">
+                        <div class="news-category">Destaque</div>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 28 de Maio, 2025</span>
+                            <span><i class="fas fa-user"></i> Redação ALB</span>
+                        </div>
+                        <h3>Relatório aponta R$ 48 bilhões em desvios no governo anterior — ALB exige CPI imediata</h3>
+                        <p>
+                            A Controladoria Nacional Independente (CNI) divulgou relatório 
+                            apontando superfaturamento em 1.240 contratos públicos firmados 
+                            entre 2020 e 2024. A ALB protocolou pedido de CPI com assinatura 
+                            de 87 parlamentares aliados para investigar cada centavo desviado.
+                        </p>
+                        <a href="#" class="news-link">Leia mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80"
+                             alt="Proposta Tributária ALB" id="foto-noticia-2">
+                        <div class="news-category" style="background:#f39c12">Economia</div>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 19 de Maio, 2025</span>
+                        </div>
+                        <h3>ALB apresenta proposta para zerar imposto de MEI nos primeiros 2 anos de atividade</h3>
+                        <p>
+                            A proposta, aprovada em comissão com apoio de 3 partidos, 
+                            prevê isenção total para novos empreendedores no período 
+                            de consolidação do negócio.
+                        </p>
+                        <a href="#" class="news-link">Leia mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1580894908361-967195033215?w=400&q=80"
+                             alt="Segurança Pública ALB" id="foto-noticia-3">
+                        <div class="news-category" style="background:#e74c3c">Segurança</div>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 10 de Maio, 2025</span>
+                        </div>
+                        <h3>Programa "Bairro Seguro" da ALB reduz homicídios em 38% nos municípios-piloto</h3>
+                        <p>
+                            Nos 12 municípios onde o programa foi implementado como projeto-piloto, 
+                            os índices de violência caíram em média 38% em 18 meses. 
+                            A ALB quer expandir para 500 cidades.
+                        </p>
+                        <a href="#" class="news-link">Leia mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline">Ver todas as notícias <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALERIA ========== -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center">
+                    <span class="label-line"></span>
+                    <span>Momentos ALB</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title center">Nossa <span class="highlight">Galeria</span></h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item tall">
+                    <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&q=80"
+                         alt="Convenção Nacional" id="galeria-1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Convenção Nacional 2024</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80"
+                         alt="ALB Qualifica" id="galeria-2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>ALB Qualifica — São Paulo</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80"
+                         alt="Fórum Econômico" id="galeria-3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Fórum Econômico ALB 2024</span>
+                    </div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&q=80"
+                         alt="Reunião Diretório Nacional" id="galeria-4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Reunião do Diretório Nacional</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&q=80"
+                         alt="ALB Empreende" id="galeria-5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>ALB Empreende — Brasília</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&q=80"
+                         alt="ALB Saúde" id="galeria-6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>ALB Saúde — Nordeste</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev"  id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"  id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ========== FILIE-SE ========== -->
+    <section class="join" id="filie-se">
+        <div class="container">
+            <div class="join-content">
+                <div class="section-label center white">
+                    <span class="label-line white"></span>
+                    <span>Faça Parte</span>
+                    <span class="label-line white"></span>
+                </div>
+                <h2>A mudança começa com <span class="highlight-white">Você</span></h2>
+                <p>
+                    Política não muda esperando pelos mesmos políticos de sempre. 
+                    Muda quando o povo decide participar. Filie-se à ALB — 
+                    sem mensalidade, sem obrigação de cargo, sem compromisso com quem não seja o Brasil.
+                </p>
+
+                <form class="join-form" id="joinForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label for="cidade">Cidade / Estado *</label>
+                            <input type="text" id="cidade" name="cidade" placeholder="Ex: São Paulo / SP" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="interesse">Como quer contribuir?</label>
+                        <select id="interesse" name="interesse">
+                            <option value="">Selecione uma opção</option>
+                            <option value="voluntario">Voluntário em projetos sociais</option>
+                            <option value="candidato">Candidato a cargo eletivo</option>
+                            <option value="militante">Militância política</option>
+                            <option value="doador">Apoiador/Doador</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="termos" required>
+                        <label for="termos">Concordo com os <a href="#">termos de uso</a> e a <a href="#">política de privacidade</a> da ALB</label>
+                    </div>
+                    <button type="submit" class="btn btn-white btn-lg">
+                        <i class="fas fa-paper-plane"></i> Enviar Filiação
+                    </button>
+                </form>
+
+                <div class="join-success" id="joinSuccess" style="display:none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Bem-vindo à ALB!</h3>
+                    <p>Obrigado por se filiar. Em breve entraremos em contato. O Brasil agradece.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label center">
+                    <span class="label-line"></span>
+                    <span>Fale Conosco</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title center">Entre em <span class="highlight">Contato</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <strong>Sede Nacional</strong>
+                            <p>Av. Paulista, 1000 - Bela Vista<br>São Paulo - SP, 01310-100</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <strong>Telefone</strong>
+                            <p>(11) 3000-0000<br>Segunda a Sexta, 8h às 18h</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <strong>E-mail</strong>
+                            <p>contato@alb.org.br<br>imprensa@alb.org.br</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Nos siga nas redes:</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-btn youtube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group contact-form-group">
+                            <label for="c-nome">Nome</label>
+                            <input type="text" id="c-nome" placeholder="Seu nome">
+                        </div>
+                        <div class="form-group contact-form-group">
+                            <label for="c-email">E-mail</label>
+                            <input type="email" id="c-email" placeholder="seu@email.com">
+                        </div>
+                        <div class="form-group contact-form-group">
+                            <label for="c-assunto">Assunto</label>
+                            <input type="text" id="c-assunto" placeholder="Assunto da mensagem">
+                        </div>
+                        <div class="form-group contact-form-group">
+                            <label for="c-mensagem">Mensagem</label>
+                            <textarea id="c-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            Enviar Mensagem <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <div class="logo-icon small">ALB</div>
+                            <div class="logo-text">
+                                <span class="logo-title">Aliança Liberal</span>
+                                <span class="logo-subtitle">Brasileira</span>
+                            </div>
+                        </div>
+                        <p>No Brasil não existe esquerda nem direita. Existe o povo — 
+                        e a ALB existe para representá-lo com transparência, planejamento e respeito.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Links Rápidos</h4>
+                        <ul>
+                            <li><a href="#inicio">Início</a></li>
+                            <li><a href="#realidade">A Realidade</a></li>
+                            <li><a href="#sobre">Sobre Nós</a></li>
+                            <li><a href="#propostas">Propostas</a></li>
+                            <li><a href="#projetos">Projetos</a></li>
+                            <li><a href="#filie-se">Filie-se</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Projetos Sociais</h4>
+                        <ul>
+                            <li><a href="#">ALB Qualifica</a></li>
+                            <li><a href="#">ALB Empreende</a></li>
+                            <li><a href="#">ALB Educa</a></li>
+                            <li><a href="#">ALB Saúde</a></li>
+                            <li><a href="#">Seja Voluntário</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-newsletter">
+                        <h4>Receba Novidades</h4>
+                        <p>Cadastre seu e-mail e fique por dentro de tudo que a ALB faz pelo Brasil.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="seu@email.com">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Aliança Liberal Brasileira — ALB. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Transparência</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="cookie-banner" id="cookieBanner">
+        <p>🍪 Usamos cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa <a href="#">política de privacidade</a>.</p>
+        <button class="btn btn-primary btn-sm" id="acceptCookies">Aceitar</button>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script>
+        // MENU HAMBURGUER
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // HEADER SCROLL
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 80));
+
+        // BACK TO TOP
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => backToTop.classList.toggle('visible', window.scrollY > 500));
+        backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) window.scrollTo({ top: target.offsetTop - document.getElementById('header').offsetHeight, behavior: 'smooth' });
+            });
+        });
+
+        // NAV ATIVO
+        const sections  = document.querySelectorAll('section[id]');
+        const navLinks  = document.querySelectorAll('.nav-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.getAttribute('id'); });
+            navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
+        });
+
+        // CONTADOR
+        function animateCounter(el) {
+            const target = parseInt(el.getAttribute('data-target'));
+            const step   = target / (2000 / 16);
+            let current  = 0;
+            const timer  = setInterval(() => {
+                current += step;
+                if (current >= target) { current = target; clearInterval(timer); }
+                el.textContent = Math.floor(current).toLocaleString('pt-BR');
+            }, 16);
+        }
+        const counterObserver = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObserver.unobserve(e.target); } });
+        });
+        document.querySelectorAll('.stat-number').forEach(el => counterObserver.observe(el));
+
+        // ANIMAÇÕES SCROLL
+        const animObs = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.proposal-card,.project-card,.news-card,.gallery-item,.reality-card').forEach(el => {
+            el.classList.add('animate-on-scroll');
+            animObs.observe(el);
+        });
+
+        // LIGHTBOX
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightbox      = document.getElementById('lightbox');
+        const lightboxImg   = document.getElementById('lightboxImg');
+        const lightboxCap   = document.getElementById('lightboxCaption');
+        let currentIndex    = 0;
+        const galleryData   = [];
+        galleryItems.forEach((item, i) => {
+            const img = item.querySelector('img');
+            const cap = item.querySelector('.gallery-overlay span');
+            galleryData.push({ src: img.src, caption: cap ? cap.textContent : '' });
+            item.addEventListener('click', () => { currentIndex = i; openLB(i); });
+        });
+        function openLB(i) {
+            lightboxImg.src = galleryData[i].src;
+            lightboxCap.textContent = galleryData[i].caption;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLB() { lightbox.classList.remove('active'); document.body.style.overflow = ''; }
+        document.getElementById('lightboxClose').addEventListener('click', closeLB);
+        document.getElementById('lightboxPrev').addEventListener('click', () => { currentIndex = (currentIndex - 1 + galleryData.length) % galleryData.length; openLB(currentIndex); });
+        document.getElementById('lightboxNext').addEventListener('click', () => { currentIndex = (currentIndex + 1) % galleryData.length; openLB(currentIndex); });
+        lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLB(); });
+        document.addEventListener('keydown', e => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLB();
+            if (e.key === 'ArrowLeft')  { currentIndex = (currentIndex - 1 + galleryData.length) % galleryData.length; openLB(currentIndex); }
+            if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % galleryData.length; openLB(currentIndex); }
+        });
+
+        // FORMULÁRIO FILIAÇÃO
+        document.getElementById('joinForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('joinSuccess').style.display = 'flex';
+        });
+
+        // FORMULÁRIO CONTATO
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            btn.innerHTML = '<i class="fas fa-check"></i> Enviado!';
+            btn.style.background = '#2ecc71';
+            btn.disabled = true;
+        });
+
+        // PARTÍCULAS
+        function createParticles() {
+            const container = document.getElementById('particles');
+            if (!container) return;
+            for (let i = 0; i < 40; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;width:${Math.random()*6+2}px;height:${Math.random()*6+2}px;animation-delay:${Math.random()*5}s;animation-duration:${Math.random()*10+5}s;`;
+                container.appendChild(p);
+            }
+        }
+        createParticles();
+
+        // COOKIE
+        const cookieBanner = document.getElementById('cookieBanner');
+        if (!localStorage.getItem('albCookies')) setTimeout(() => cookieBanner.classList.add('visible'), 2000);
+        document.getElementById('acceptCookies').addEventListener('click', () => {
+            localStorage.setItem('albCookies', 'true');
+            cookieBanner.classList.remove('visible');
+        });
+
+        // PARALLAX
+        window.addEventListener('scroll', () => {
+            const hero = document.querySelector('.hero');
+            if (hero) hero.style.backgroundPositionY = window.scrollY * 0.4 + 'px';
+        });
+    </script>
+</body>
+</html>
